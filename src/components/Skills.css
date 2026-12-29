@@ -1,0 +1,103 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(10px);
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    background var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-accent);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-glow);
+}
+
+.skill-card--wide {
+  grid-column: 1 / -1;
+}
+
+.skill-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+}
+
+.skill-card__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--gradient-accent-soft);
+  border: 1px solid rgba(124, 111, 247, 0.28);
+  color: var(--accent-blue);
+}
+
+.skill-card__title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.skill-card__desc {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.skill-card__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.58rem;
+}
+
+.skill-chip {
+  padding: 0.44rem 0.88rem;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.81rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: rgba(8, 12, 24, 0.72);
+  border: 1px solid var(--border-subtle);
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    background var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.skill-card:hover .skill-chip {
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+.skill-chip:hover {
+  color: #ffffff;
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 760px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}
