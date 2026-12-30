@@ -4,4 +4,4 @@ Personal portfolio website built to showcase my skills, projects, education, and
 
 **Tech Stack:** React.js, JavaScript, CSS, Vite
 
-**Live Website:** [Visit Portfolio](https://portfolio-three-nu-wuygegoj7d.vercel.app)
+**Live Website:** [Visit Portfolio](https://portfolio-p68hadbs7-redishettysanjanas-projects.vercel.app/)
